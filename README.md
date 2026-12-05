@@ -1,5 +1,5 @@
 # Scriptorium
-A collection of userscripts
+A collection of userscripts to use with TamperMonkey extension
 
 ## Userscripts
 | Script | Description | Install |
